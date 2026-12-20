@@ -9,6 +9,6 @@ I enjoy building systems and solving problems with code. My specialties are dist
 
 ### I just watched...
 
-<!-- START_SECTION:films -->[Avengers: Doomsday, 2026 - ★½](https://letterboxd.com/pdeziel/film/avengers-doomsday/)
+<!-- START_SECTION:films -->[Dune: Part Three, 2026 - ★★★★](https://letterboxd.com/pdeziel/film/dune-part-three/)
 
-<img src="https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411" alt="Avengers: Doomsday, 2026 - ★½" width="100" height="150" /><!-- END_SECTION:films -->
+<img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7" alt="Dune: Part Three, 2026 - ★★★★" width="100" height="150" /><!-- END_SECTION:films -->
