@@ -9,6 +9,6 @@ I enjoy building systems and solving problems with code. My specialties are dist
 
 ### I just watched...
 
-<!-- START_SECTION:films -->[Dune: Part Three, 2026 - ★★★★](https://letterboxd.com/pdeziel/film/dune-part-three/)
+<!-- START_SECTION:films -->[Home Alone 3, 1997 - ★](https://letterboxd.com/pdeziel/film/home-alone-3/)
 
-<img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7" alt="Dune: Part Three, 2026 - ★★★★" width="100" height="150" /><!-- END_SECTION:films -->
+<img src="https://a.ltrbxd.com/resized/film-poster/4/6/8/9/1/46891-home-alone-3-0-600-0-900-crop.jpg?v=9efdfb9054" alt="Home Alone 3, 1997 - ★" width="100" height="150" /><!-- END_SECTION:films -->
