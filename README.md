@@ -9,6 +9,6 @@ I enjoy building systems and solving problems with code. My specialties are dist
 
 ### I just watched...
 
-<!-- START_SECTION:films -->[Pitch Black, 2000 - ★★½](https://letterboxd.com/pdeziel/film/pitch-black/)
+<!-- START_SECTION:films -->[The Star Wars Holiday Special, 1978 - ★★★](https://letterboxd.com/pdeziel/film/the-star-wars-holiday-special/)
 
-<img src="https://a.ltrbxd.com/resized/sm/upload/dz/qs/cp/de/z46wU1mzQm6b1LoqGG8E2uWNnFW-0-600-0-900-crop.jpg?v=141e3a7201" alt="Pitch Black, 2000 - ★★½" width="100" height="150" /><!-- END_SECTION:films -->
+<img src="https://a.ltrbxd.com/resized/film-poster/6/1/0/3/6/61036-the-star-wars-holiday-special-0-600-0-900-crop.jpg?v=598f66250b" alt="The Star Wars Holiday Special, 1978 - ★★★" width="100" height="150" /><!-- END_SECTION:films -->
