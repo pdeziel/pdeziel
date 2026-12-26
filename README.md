@@ -9,6 +9,6 @@ I enjoy building systems and solving problems with code. My specialties are dist
 
 ### I just watched...
 
-<!-- START_SECTION:films -->[The Star Wars Holiday Special, 1978 - ★★★](https://letterboxd.com/pdeziel/film/the-star-wars-holiday-special/)
+<!-- START_SECTION:films -->[The Muppet Christmas Carol, 1992 - ★★★★](https://letterboxd.com/pdeziel/film/the-muppet-christmas-carol/)
 
-<img src="https://a.ltrbxd.com/resized/film-poster/6/1/0/3/6/61036-the-star-wars-holiday-special-0-600-0-900-crop.jpg?v=598f66250b" alt="The Star Wars Holiday Special, 1978 - ★★★" width="100" height="150" /><!-- END_SECTION:films -->
+<img src="https://a.ltrbxd.com/resized/film-poster/4/6/2/3/1/46231-the-muppet-christmas-carol-0-600-0-900-crop.jpg?v=f16d842c57" alt="The Muppet Christmas Carol, 1992 - ★★★★" width="100" height="150" /><!-- END_SECTION:films -->
